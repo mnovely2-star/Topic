@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Taufik Rasya | Profile</title>
+
+<style>
+:root{
+    --bg1:#070a12;
+    --bg2:#0f172a;
+    --card:rgba(255,255,255,0.06);
+    --stroke:rgba(255,255,255,0.12);
+    --text:#e5e7eb;
+    --muted:#94a3b8;
+    --accent:#22d3ee;
+    --accent2:#a78bfa;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:system-ui, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:radial-gradient(circle at top, #1e293b, var(--bg1));
+    color:var(--text);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:650px;
+    animation:fade 0.9s ease;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--stroke);
+    border-radius:24px;
+    padding:28px;
+    backdrop-filter:blur(18px);
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    padding-bottom:20px;
+    border-bottom:1px solid var(--stroke);
+}
+
+.name{
+    font-size:28px;
+    font-weight:800;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.role{
+    font-size:14px;
+    color:var(--muted);
+    margin-top:6px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:18px;
+    margin-top:20px;
+}
+
+/* BOX */
+.box{
+    background:rgba(255,255,255,0.04);
+    border:1px solid var(--stroke);
+    border-radius:18px;
+    padding:16px;
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-4px);
+    border-color:var(--accent);
+}
+
+/* TITLE */
+.title{
+    font-size:13px;
+    color:var(--accent);
+    letter-spacing:1px;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+/* TEXT */
+p{
+    font-size:14px;
+    color:var(--text);
+    line-height:1.6;
+}
+
+/* HOBI */
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.tag{
+    font-size:13px;
+    padding:7px 12px;
+    border-radius:999px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid var(--stroke);
+    transition:0.3s;
+}
+
+.tag:hover{
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    color:#000;
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    margin-top:18px;
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* ANIMATION */
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="header">
+            <div class="name">Muhammad Taufik Rasya</div>
+            <div class="role">Pelajar • Sport Enthusiast • Team Player</div>
+        </div>
+
+        <div class="grid">
+
+            <div class="box">
+                <div class="title">TENTANG SAYA</div>
+                <p>
+                    Saya Muhammad Taufik Rasya, seorang pelajar yang memiliki minat besar di bidang olahraga.
+                    Saya senang bekerja sama dalam tim, disiplin, dan selalu berusaha berkembang dalam setiap aktivitas.
+                </p>
+            </div>
+
+            <div class="box">
+                <div class="title">HOBI</div>
+                <div class="tags">
+                    <div class="tag">⚽ Futsal</div>
+                    <div class="tag">🏸 Badminton</div>
+                    <div class="tag">🏐 Voly</div>
+                    <div class="tag">🏀 Basket</div>
+                    <div class="tag">🏊 Berenang</div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="title">MOTTO</div>
+                <p>
+                    “Disiplin kecil hari ini akan menjadi kemenangan besar di masa depan.”
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            © 2026 • Personal Portfolio Website
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
